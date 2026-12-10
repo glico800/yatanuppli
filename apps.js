@@ -14,4 +14,11 @@ window.APPS = [
     url: "https://glico800.github.io/furano-compass/",
     image: "https://glico800.github.io/furano-compass/ogp.png",
   },
+  {
+    name: "とびだせ稚外！",
+    description:
+      "北海道の地名をもじった名前（例：稚内→稚外）から、元の地名を2択で当てるクイズ。35秒（北海道の35市にちなんで）で何問正解できるか挑戦しよう。",
+    url: "https://glico800.github.io/tobidase-wakkagai/",
+    image: "https://glico800.github.io/tobidase-wakkagai/ogp.png",
+  },
 ];
