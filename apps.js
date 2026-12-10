@@ -4,7 +4,7 @@ window.APPS = [
   {
     name: "JET-RISU",
     description:
-      "背中のジェットで宇宙を左上へ飛んでいく、エゾリスの群れを眺めるだけの Web アプリ。JET-SHIKA へのオマージュとして、鹿を帯広にゆかりのあるエゾリスに、草原を宇宙に置き換えています。",
+      "背中のジェットで宇宙を左上へ飛んでいく、エゾリスの群れを眺めるだけの Web アプリ。JET-SHIKA へのオマージュとして、鹿を十勝にたくさんいるエゾリスに、草原を宇宙に置き換えています。",
     url: "https://glico800.github.io/jet-risu/",
     image: "https://glico800.github.io/jet-risu/ogp.png",
   },
