@@ -21,4 +21,10 @@ window.APPS = [
     url: "https://glico800.github.io/tobidase-wakkagai/",
     image: "https://glico800.github.io/tobidase-wakkagai/ogp.png",
   },
+  {
+    name: "デフラグ・ポモドーロ",
+    description: "懐かしのデフラグ画面を眺めながら作業しよう！",
+    url: "https://glico800.github.io/defrag-pomodoro/",
+    image: "https://glico800.github.io/defrag-pomodoro/ogp.png",
+  },
 ];
