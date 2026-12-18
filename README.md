@@ -1,9 +1,9 @@
 # ぐりこヤタヌプリ
 
 glico800 が作ったヤタヌプリ（a.k.a. クソアプリ）のまとめサイト。
-ヤタヌプリは「役立たぬアプリ」の略。
+ヤタヌプリ（Yatanuppli）は「役立たぬアプリ」の略。
 
-https://glico800.github.io/yatanupuri/
+https://glico800.github.io/yatanuppli/
 
 ## アプリの追加
 
