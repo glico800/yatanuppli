@@ -1,8 +1,9 @@
-# glico800's kuso-app
+# glico800's ヤタヌプリ
 
-glico800 が作ったクソアプリのまとめサイト。
+glico800 が作ったヤタヌプリ（a.k.a. クソアプリ）のまとめサイト。
+ヤタヌプリは「役立たぬアプリ」の略。
 
-https://glico800.github.io/kuso-app/
+https://glico800.github.io/yatanupuri/
 
 ## アプリの追加
 
