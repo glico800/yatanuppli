@@ -27,4 +27,10 @@ window.APPS = [
     url: "https://glico800.github.io/defrag-pomodoro/",
     image: "https://glico800.github.io/defrag-pomodoro/ogp.png",
   },
+  {
+    name: "CSS地球儀",
+    description: "ズームできない、ただの地球儀。スワイプでくるくる回すだけ。",
+    url: "https://glico800.github.io/css-globe/",
+    image: "https://glico800.github.io/css-globe/ogp.png",
+  },
 ];
