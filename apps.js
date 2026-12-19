@@ -33,4 +33,10 @@ window.APPS = [
     url: "https://glico800.github.io/css-globe/",
     image: "https://glico800.github.io/css-globe/ogp.png",
   },
+  {
+    name: "ぬるぽｶﾞｯシューティング",
+    description: "ぬるぽをひたすらｶﾞｯするお仕事です。",
+    url: "https://glico800.github.io/nurupo-shooting/",
+    image: "https://glico800.github.io/nurupo-shooting/ogp.png",
+  },
 ];
