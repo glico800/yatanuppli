@@ -42,7 +42,24 @@
     </ul>
   </footer>
 
-  <script src="apps.js"></script>
-  <script src="main.js"></script>
+  <!--
+    apps.js / main.js は毎回最新を読み込む。
+    GitHub Pages はファイルをブラウザに10分ほどキャッシュさせるので、
+    普通に <script src="apps.js"> と書くと、アプリを追加してもしばらく古い一覧が表示されてしまう。
+    そこで URL の末尾に「?v=今の時刻」を付けて、毎回別のファイルとして取りに行かせる。
+    （apps.js を読み終わってから main.js を読む順番は守る）
+  -->
+  <script>
+    (() => {
+      const v = Date.now();
+      const load = (src, next) => {
+        const s = document.createElement("script");
+        s.src = `${src}?v=${v}`;
+        if (next) s.onload = next;
+        document.body.appendChild(s);
+      };
+      load("apps.js", () => load("main.js"));
+    })();
+  </script>
 </body>
 </html>
