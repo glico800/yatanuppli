@@ -39,4 +39,10 @@ window.APPS = [
     url: "https://glico800.github.io/nurupo-shooting/",
     image: "https://glico800.github.io/nurupo-shooting/ogp.png",
   },
+  {
+    name: "ドパッター",
+    description: "ドーパミンが出る、どこか懐かしいSNS風アプリ。何を投稿しても、必ず万バズ。",
+    url: "https://glico800.github.io/dopatter/",
+    image: "https://glico800.github.io/dopatter/ogp.png",
+  },
 ];
