@@ -45,4 +45,11 @@ window.APPS = [
     url: "https://glico800.github.io/dopatter/",
     image: "https://glico800.github.io/dopatter/ogp.png",
   },
+  {
+    // 何のJSかは開いてのお楽しみなので、画像はあえて「No Image」にしている
+    name: "Little JS Playground",
+    description: "小さなJSの遊び場です。",
+    url: "https://glico800.github.io/little-js-playground/",
+    image: "no-image.svg",
+  },
 ];

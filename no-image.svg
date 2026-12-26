@@ -1,0 +1,8 @@
+<!-- 画像をあえて用意していないアプリのカード用。大きな「？」と No Image -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#e2e2de"/>
+  <g text-anchor="middle" fill="#777777" font-family="system-ui, -apple-system, 'Hiragino Sans', 'Segoe UI', Arial, sans-serif">
+    <text x="600" y="410" font-size="400" font-weight="800">?</text>
+    <text x="600" y="545" font-size="84" font-weight="600">No Image</text>
+  </g>
+</svg>
