@@ -52,4 +52,10 @@ window.APPS = [
     url: "https://glico800.github.io/little-js-playground/",
     image: "no-image.svg",
   },
+  {
+    name: "鬼の居ぬ間に洗濯",
+    description: "鬼のいない間に、洗濯を終わらせよう。",
+    url: "https://glico800.github.io/oni-no-inuma/",
+    image: "https://glico800.github.io/oni-no-inuma/ogp.png",
+  },
 ];
